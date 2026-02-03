@@ -1,0 +1,147 @@
+{
+  "plastics": [
+    {
+      "id": "99ee",
+      "material": "Iron",
+      "length": 15098.100000000004,
+      "color": "Чёрный",
+      "printerId": null
+    },
+    {
+      "id": "7d22",
+      "material": "Plastic",
+      "length": 11651.000000000004,
+      "color": "Зелёный",
+      "printerId": null
+    },
+    {
+      "id": "4e03",
+      "material": "Aluminum",
+      "length": 50,
+      "color": "Жёлтый",
+      "printerId": null
+    },
+    {
+      "id": "d751",
+      "material": "n",
+      "length": 100,
+      "color": "Зелёный",
+      "printerId": null
+    }
+  ],
+  "models": [
+    {
+      "id": "e580",
+      "name": "Cylinder",
+      "plasticLength": 10,
+      "printingTime": 100,
+      "createdAt": "2025-12-30T06:32:11.321Z",
+      "status": "done",
+      "inQueue": true,
+      "progress": 100,
+      "color": "Зелёный"
+    },
+    {
+      "id": "d4c3",
+      "name": "Cylinder",
+      "plasticLength": 10,
+      "printingTime": 100,
+      "createdAt": "2025-12-30T06:53:57.822Z",
+      "status": "done",
+      "inQueue": true,
+      "progress": 100,
+      "color": "Зелёный"
+    },
+    {
+      "id": "0313",
+      "name": "видыви",
+      "plasticLength": 3942,
+      "printingTime": 3410,
+      "createdAt": "2026-02-03T14:17:53.158Z",
+      "status": "created"
+    },
+    {
+      "id": "dafa",
+      "name": "Cylinder",
+      "plasticLength": 429,
+      "printingTime": 13491,
+      "createdAt": "2026-02-03T14:19:20.118Z",
+      "status": "done",
+      "inQueue": true,
+      "progress": 100,
+      "color": "Зелёный"
+    },
+    {
+      "id": "2a23",
+      "name": "видыви (Копия)",
+      "plasticLength": 3942,
+      "printingTime": 3410,
+      "createdAt": "2026-02-03T14:18:25.338Z",
+      "status": "created"
+    },
+    {
+      "id": "c6a4",
+      "name": "видыви (Копия)",
+      "plasticLength": 3942,
+      "printingTime": 3410,
+      "createdAt": "2026-02-03T14:18:27.421Z",
+      "status": "created"
+    },
+    {
+      "id": "dafa",
+      "name": "Cylinder",
+      "plasticLength": 429,
+      "printingTime": 13491,
+      "createdAt": "2026-02-03T14:18:13.240Z",
+      "status": "created",
+      "inQueue": true,
+      "progress": null
+    }
+  ],
+  "printers": [
+    {
+      "id": "08e4",
+      "brand": "Raise",
+      "modelNumber": "FDM 3D",
+      "printSpeed": 55,
+      "plastic": {
+        "id": "99ee",
+        "material": "Iron",
+        "length": 15098.100000000004,
+        "color": "Чёрный",
+        "printerId": null
+      },
+      "isPrinting": false,
+      "queue": [],
+      "error": null,
+      "selectedModel": null,
+      "progress": 100
+    },
+    {
+      "id": "s0n2",
+      "brand": "Picasoo",
+      "modelNumber": "DLP 3D",
+      "printSpeed": 40,
+      "plastic": {
+        "id": "7d22",
+        "material": "Plastic",
+        "length": 11651.000000000004,
+        "color": "Зелёный",
+        "printerId": null
+      },
+      "isPrinting": false,
+      "queue": [],
+      "error": null,
+      "selectedModel": null,
+      "progress": 100
+    },
+    {
+      "id": "f360",
+      "brand": "Cylinder",
+      "modelNumber": "100",
+      "printSpeed": 10,
+      "plastic": null,
+      "isPrinting": false
+    }
+  ]
+}
